@@ -1,0 +1,51 @@
+## Editor Support
+
+This UI theme and colour scheme plugin has been developed and tested in the following Jetbrains IDE's:
+
+- IntelliJ
+- Android Studio
+- WebStorm
+- RubyMine
+- GoLand
+
+
+## Installation
+
+1. Download the latest `*.jar` from the Releases.
+2. Install the plugin from disk. You can see instructions on how to do that [here](https://www.jetbrains.com/help/idea/managing-plugins.html#install_plugin_from_disk).
+3. Press "Apply" to activate the plugin.
+4. You should notice both the UI theme and the colour scheme change. If they do not change, you can do the following in your IDE settings:
+    1. Navigate to **Appearance & Behavior &rarr; Appearance** and choose the theme **CMYK colourrrs** from the dropdown
+    2. Navigate to **Editor &rarr; Color Scheme** and choose the scheme **CMYK colourrrs** from the dropdown.
+
+
+### UI theme setting
+
+![image](https://github.com/techygrrrl/techygrrrl-cmyk-jetbrains-ui-theme/assets/88961088/94ba5aed-7b5c-45ee-99f0-b1bee6a36784)
+
+### Colour scheme setting
+
+![image](https://github.com/techygrrrl/techygrrrl-cmyk-jetbrains-ui-theme/assets/88961088/c0258968-e0f9-430f-b140-e802ea0ce352)
+
+
+## Screenshots
+
+Example Android view model with an interface.
+
+![image](https://github.com/techygrrrl/techygrrrl-cmyk-jetbrains-ui-theme/assets/88961088/79183a64-82be-42f1-a9b9-564eba43e525)
+
+In the following you can see comments, todos, labels, and brace highlighting.
+
+![image](https://github.com/techygrrrl/techygrrrl-cmyk-jetbrains-ui-theme/assets/88961088/cd0a804b-91a6-4cbd-ac0b-887d96349af1)
+
+Example Android fragment.
+
+![image](https://github.com/techygrrrl/techygrrrl-cmyk-jetbrains-ui-theme/assets/88961088/46f0dea2-d526-45b2-bcc4-175e45dfad65)
+
+Example XML strings file.
+
+![image](https://github.com/techygrrrl/techygrrrl-cmyk-jetbrains-ui-theme/assets/88961088/2d52b80c-8d6a-4b2a-a3d3-7a54167f4330)
+
+Example Git gutter.
+
+![image](https://github.com/techygrrrl/techygrrrl-cmyk-jetbrains-ui-theme/assets/88961088/dd6020dc-5445-4011-8356-7373719ecf03)
