@@ -1,6 +1,6 @@
 ## Editor Support
 
-This UI theme and colour scheme plugin has been developed and tested in the following Jetbrains IDE's:
+This UI theme and colour scheme plugin has been developed and tested in the following JetBrains IDE's:
 
 - IntelliJ
 - Android Studio
@@ -11,7 +11,7 @@ This UI theme and colour scheme plugin has been developed and tested in the foll
 
 ## Installation
 
-1. Download the latest `*.jar` from the Releases.
+1. Download the latest `*.jar` from the [Releases](https://github.com/techygrrrl/techygrrrl-cmyk-jetbrains-theme/releases).
 2. Install the plugin from disk. You can see instructions on how to do that [here](https://www.jetbrains.com/help/idea/managing-plugins.html#install_plugin_from_disk).
 3. Press "Apply" to activate the plugin.
 4. You should notice both the UI theme and the colour scheme change. If they do not change, you can do the following in your IDE settings:
@@ -22,6 +22,7 @@ This UI theme and colour scheme plugin has been developed and tested in the foll
 ### UI theme setting
 
 ![image](https://github.com/techygrrrl/techygrrrl-cmyk-jetbrains-ui-theme/assets/88961088/94ba5aed-7b5c-45ee-99f0-b1bee6a36784)
+
 
 ### Colour scheme setting
 
