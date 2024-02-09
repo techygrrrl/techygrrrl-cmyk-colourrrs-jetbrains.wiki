@@ -28,7 +28,7 @@ It should work for all JetBrains IDE's but the language support may vary. If you
 
 ### Using the UI theme
 
-To use the UI theme, navigate to **Appearance & Behavior &rarr; Appearance** and choose the theme **CMYK colourrrs** from the dropdown
+To use the UI theme, navigate to **Appearance & Behavior &rarr; Appearance** and choose the theme **CMYK** from the dropdown
 
 ![image](https://github.com/techygrrrl/techygrrrl-cmyk-jetbrains-ui-theme/assets/88961088/94ba5aed-7b5c-45ee-99f0-b1bee6a36784)
 
