@@ -15,6 +15,8 @@ This UI theme and colour scheme plugin has been developed and tested in the foll
 - RubyMine
 - GoLand
 
+It should work for all JetBrains IDE's but the language support may vary. If you see some colours look off (e.g. some default dark colours showing up), please create an issue with screenshots and include the editor name and some sample code to reproduce.
+
 
 ## Installation
 
